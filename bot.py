@@ -17,7 +17,7 @@ logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 
 # Токен бота (получите у @BotFather)
-BOT_TOKEN = "8534244823:AAE6LxNkXr00j9FoD-oFQ24uc-96kcdMAAo"
+BOT_TOKEN = ""
 
 
 async def main():
